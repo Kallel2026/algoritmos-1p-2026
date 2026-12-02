@@ -127,7 +127,7 @@ int menu()
     printf("[0] - Sair.\n");
     printf("[1] - Inserir Guerreiros.\n");
     printf("[2] - Mostrar Guerreiros.\n");
-    printf("[3] - Sortear guerreiro.\n");
+    printf("[3] - Sortear Guerreiro.\n");
     printf("[4] - Resultado.\n");
 
     printf("\nEscolha uma opção: ");
@@ -153,7 +153,7 @@ int main()
             inserir_guerreiro(&ini);
             break;
         case 2:
-            printf("Guerreiros inseridos.\n");
+            printf("Nenhum guerreiro foi inserido.\n");
             mostrar_guerreiro(ini);
             break;
         case 3:
@@ -164,7 +164,7 @@ int main()
                 printf("Sorteie o guerreiro primeiro e depois use essa opção.\n");
                 break;
             }
-            printf("guerreiro selecionado: %d\n\n", sorteado->id);
+            printf("\nguerreiro selecionado: %d\n\n", sorteado->id);
             remover_guerreiro(&ini, sorteado);
             sorteado = NULL;
             break;

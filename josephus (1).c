@@ -130,7 +130,7 @@ int menu()
     printf("[3] - Sortear Soldado.\n");
     printf("[4] - Resultado.\n");
 
-    printf("\nEscolha uma opção: ");
+    printf("\nEscolha uma opção: \n");
     scanf("%i", &opc);
     return opc;
 }
